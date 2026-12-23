@@ -1,0 +1,24 @@
+name: martllm
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ai
+  tags:
+    - ai
+    - media
+    - image-generation
+    - video-generation
+    - cost-control
+    - remote
+about:
+  title: MartLLM
+  description: Price a paid model call before making it, then run it under a hard cap. Chat, image, video, music and speech across an open model market.
+  icon: https://martllm.com/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://api.martllm.com/mcp/connect
+oauth:
+  - provider: martllm
+    secret: com.martllm.api_key
+    env: MARTLLM_API_KEY
